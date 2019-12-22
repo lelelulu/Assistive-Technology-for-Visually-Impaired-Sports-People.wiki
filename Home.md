@@ -13,8 +13,9 @@ The overarching objective of this project is to make a quantifiable, positive im
 ### 2.1.Give visually impaired people independence while keeping them safe. 
 We aim to give visually impaired people independence to participate in sporting activities while keeping them safe. 
   * To do this we will create a system that can be operated by visually impaired people, with the assistance of a guide, to navigate a course. 
-  * We will also ensure their safety by also linking a guide to their location and status. Note:
-To measure if we have met this goal, a participant should be able to navigate the course with minimal intervention by a guide, but the guide should also receive alerts in the event that a VIP that they are supervising is about to be put in an unsafe situation.
+  * We will also ensure their safety by also linking a guide to their location and status.
+
+Note: To measure if we have met this goal, a participant should be able to navigate the course with minimal intervention by a guide, but the guide should also receive alerts in the event that a VIP that they are supervising is about to be put in an unsafe situation.
 
 ### 2.2.Allow for a better guide to participant ratio to promote wider engagement.
 We want a larger amount of visually impaired people to have the opportunity to be active. To relieve the stress on the small number of volunteer guides, our system will be able to increase the participant to guide ratio from one to one to at least two to one, if not better.
@@ -40,9 +41,15 @@ The android application itself will have two different sections for both VIPs fo
 * For the participants themselves, the application will stream their location to the backend server as well as alert the user when they are straying from the pre-defined path.
 * The guides will be able to start a session and add VIPs to it. Once added, they will be able to see the location of all VIPs in their session and will receive notifications when a VIP they are supervising is off or moving off the path.
 
-We will not be able to create a complete user experience for blind people to use our application during this period of work. The assistance of the guide will be necessary during the setup of the app.
+Note: 
+* We will not be able to create a complete user experience for blind people to use our application during this period of work. The assistance of the guide will be necessary during the setup of the app.
+* The application will not be able to create custom maps or create accounts. 
+* As the application will most likely utilize geolocations to track VIP location, there may be certain limitations. These include: 
+  * imprecise measurements due to GPS granularity
+  * latency between measurement and movement
+  * incorrect readings and/or late warnings at high speeds
 
-The application will not be able to create custom maps or create accounts. As the application will most likely utilize geolocations to track VIP location, there may be certain limitations. These include imprecise measurements due to GPS granularity, latency between measurement and movement and incorrect readings and/or late warnings at high speeds. We will create a testing document to test the limitations of the system once completed.
+We will create a testing document to test the limitations of the system once completed.
 
 ### 5.2.Backend System
 The backend system will be a simple server written in python, which leaves the scope for future development. Due to the time constraints, the backend will be very simplistic and could be expanded upon if time permits. This will be run locally for demonstration purposes. It will not be deployed or hosted in any way unless necessary to complete the project.
