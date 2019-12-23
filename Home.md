@@ -71,3 +71,5 @@ All artifacts created by the Assistive Tech Group team will remain the property 
 ## 8.Team Member
 Aidan Sawers, Ya Ting Wang, Ruichi Wu, Yiman Huang, Xu Duan, Stephen Waring, Le Fang
 
+## 9.Related Link
+Jira: https://assistivetechgroup.atlassian.net/wiki/spaces/ASTG/overview
