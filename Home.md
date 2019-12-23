@@ -1,5 +1,6 @@
 Welcome to the Assistive-Technology-for-Visually-Impaired-Sports-People wiki!
-## Project period: 2019/07 to now,  postgraduate project
+## Project period
+From 07/08/2019 To 25/10/2019,  Postgraduate project (will continue from 23/02/2019) 
 
 ## 1.Overview
 For visually impaired people (VIP) to participate in sports such as skiing, paddling or running, in most cases they need a one on one guide. These guides are usually volunteers, and such they are spread thin.
