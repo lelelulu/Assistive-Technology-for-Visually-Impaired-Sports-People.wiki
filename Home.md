@@ -26,7 +26,6 @@ We want a larger amount of visually impaired people to have the opportunity to b
 ### 2.3.Create a robust, reliable system that is applicable to multiple sports and activities to ensure that as many people benefit from this system as possible.
 We believe that a path following system could be applicable to multiple sports and activities, and so aim to leave the scope open for these applications rather than designed specifically for one. To make sure that the system is applicable to all applications, it needs to be robust and reliable in all circumstances. We will explore the possible applications of this system in relation to our stakeholders and attempt to ensure that it remains usable for as many identified uses as possible.
 
-
 ## 3.How to test our product
 We strive to create a product that is beneficial to our stakeholders so we will prove its effectiveness by conducting a test both with and without our system in place. The results of this will show if we have met our overarching objective by quantifying the impact our system has on the stakeholder community.
 
@@ -69,7 +68,15 @@ We aim to deliver 4 releases. 3 prototypes and one MVP across two platforms, a b
 All artifacts created by the Assistive Tech Group team will remain the property of the Assistive Tech Group.
 
 ## 8.Team Member
-Aidan Sawers, Ya Ting Wang, Ruichi Wu, Yiman Huang, Xu Duan, Stephen Waring, Le Fang
+|Name           | Role |
+| :-----------: | :-----------:|
+|Aidan Sawers | technical manager   |
+|Ya Ting Wang |backend-developer QA  |
+|Ruichi Wu    |all-round developer   |
+|Yiman Huang  |all-round developer    |
+|Xu Duan      |all-round developer    |
+|Stephen Waring| product manager  |
+|Le Fang |  frontend-developer        |
 
 ## 9.Related Link
 Jira: https://assistivetechgroup.atlassian.net/wiki/spaces/ASTG/overview
