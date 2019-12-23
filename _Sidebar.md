@@ -11,5 +11,6 @@
 * [6.Deliverables and timeframe](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#6deliverables-and-timeframe)
 * [7.Intellectual property](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#7intellectual-property)
 * [8.Team member](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#8team-member)
+* [9.Related link](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki)
 
 
