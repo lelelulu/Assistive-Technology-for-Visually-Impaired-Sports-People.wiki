@@ -1,4 +1,5 @@
 Welcome to the Assistive-Technology-for-Visually-Impaired-Sports-People wiki!
+## Project period: 2019/07 to now,  postgraduate project
 
 ## 1.Overview
 For visually impaired people (VIP) to participate in sports such as skiing, paddling or running, in most cases they need a one on one guide. These guides are usually volunteers, and such they are spread thin.
