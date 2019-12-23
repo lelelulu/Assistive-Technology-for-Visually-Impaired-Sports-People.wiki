@@ -1,15 +1,15 @@
-* 1.Overview
-* 2.Objectives
-   * 2.1.Give visually impaired people independence while keeping them safe
-   * 2.2.Allow for a better guide to participant ratio
-   * 2.3.Create a robust, reliable system 
-* 3.How to test our product
-* 4.Period of work
-* 5.Scope of Work
-   * 5.1.Android application
-   * 5.2.Backend system
-6.Deliverables and timeframe
-7.Intellectual property
-8.Team member
+* [1.Overview](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#1overview)
+* [2.Objectives](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#2Objectives)
+   * [2.1.Give visually impaired people independence while keeping them safe](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#21give-visually-impaired-people-independence-while-keeping-them-safe)
+   * [2.2.Allow for a better guide to participant ratio](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#22allow-for-a-better-guide-to-participant-ratio-to-promote-wider-engagement)
+   * [2.3.Create a robust, reliable system](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#23create-a-robust-reliable-system-that-is-applicable-to-multiple-sports-and-activities-to-ensure-that-as-many-people-benefit-from-this-system-as-possible)
+* [3.How to test our product](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#3how-to-test-our-product)
+* [4.Period of work](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#4period-of-work)
+* [5.Scope of Work](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#5scope-of-work)
+   * [5.1.Android application](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#51android-application)
+   * [5.2.Backend system](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#52backend-system)
+* [6.Deliverables and timeframe](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#6deliverables-and-timeframe)
+* [7.Intellectual property](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#7intellectual-property)
+* [8.Team member](https://github.com/lelelulu/Assistive-Technology-for-Visually-Impaired-Sports-People/wiki#8team-member)
 
 
